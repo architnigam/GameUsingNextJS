@@ -1,0 +1,57 @@
+A real-time multiplayer cyber-strategy game built with Next.js and a full backend system.
+
+Tech stack:
+Here is the final Tech Stack section formatted cleanly for your README.md 👇
+
+You can paste this directly.
+
+## 🏗 Final Tech Stack
+
+### 🖥 Frontend
+- **Next.js 14 (App Router)** – Full-stack React framework
+- **React 18** – Component-based UI architecture
+- **TypeScript** – Static typing & maintainability
+- **Tailwind CSS** – Utility-first styling
+- **HTML5 Canvas** – Game rendering & animations
+- **Zustand** – Global state management
+
+---
+
+### ⚙ Backend
+- **Next.js API Routes** – Server-side logic & REST APIs
+- **Node.js** – Backend runtime environment
+- **Socket.io** – Real-time multiplayer communication
+
+---
+
+### 🗄 Database
+- **PostgreSQL** – Relational database
+- **Prisma ORM** – Type-safe database queries & schema management
+
+---
+
+### 🔐 Authentication & Security
+- **JWT (JSON Web Tokens)** – Secure session management
+- **bcrypt** – Password hashing
+- **Protected API routes** – Middleware-based authorization
+
+---
+
+### 🎮 Game Architecture
+- Server-authoritative battle system
+- Real-time zone update engine
+- Backend-driven resource economy
+- Timed puzzle generation logic
+
+---
+
+### 🚀 Deployment
+- **Vercel** – Frontend & API hosting
+- **Supabase / Railway** – PostgreSQL hosting
+
+---
+
+### 🧪 Development Tools
+- ESLint + Prettier
+- Postman / Thunder Client
+- pgAdmin / Supabase Dashboard
